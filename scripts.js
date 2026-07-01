@@ -79,7 +79,7 @@ const projects = [
       'A simple, fully functional budget tracking website built with vanilla HTML, CSS, and JavaScript.',
     stack: 'HTML5, CSS3, JavaScript',
     links: [
-      { label: 'GitHub', href: 'https://github.com/ashamarieparke/budget-tracker' },
+      { label: 'GitHub', href: 'https://github.com/aparke1/budget-tracker' },
       { label: 'Web App Link', href: 'https://budget-tracker-new.netlify.app/' },
     ],
   },
