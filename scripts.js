@@ -73,6 +73,17 @@ const experience = [
 
 const projects = [
   {
+    icon: 'fa-credit-card',
+    title: 'Budget Tracker',
+    description:
+      'A simple, fully functional budget tracking website built with vanilla HTML, CSS, and JavaScript.',
+    stack: 'HTML5, CSS3, JavaScript',
+    links: [
+      { label: 'GitHub', href: 'https://github.com/ashamarieparke/budget-tracker' },
+      { label: 'Web App Link', href: 'https://budget-tracker-new.netlify.app/' },
+    ],
+  },
+  {
     icon: 'fa-leaf',
     title: 'EcoAgent',
     description:
