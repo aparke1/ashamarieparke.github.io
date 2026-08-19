@@ -106,6 +106,10 @@ const projects = [
     links: [
       { label: 'GitHub', href: 'https://github.com/aparke1/EcoAgent' },
       {
+        label: 'Github for Version 2.0',
+        href: 'https://github.com/aparke1/ecoagent-v2',
+      },
+      {
         label: 'Link',
         href: 'https://ecoagent.netlify.app',
       },
