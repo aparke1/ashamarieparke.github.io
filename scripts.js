@@ -45,19 +45,6 @@ const skills = [
 
 const experience = [
   {
-    type: 'Externship',
-    badge: '💻',
-    company: 'Extern',
-    title: 'PwC Nonprofit AI Consulting Extern',
-    date: 'June 2026 - August 2026',
-    location: 'Remote',
-    bullets: [
-      'Applied Python, exploratory data analysis, and AI-assisted review to support analysis of multi-source youth justice facility data.',
-      'Used AI tools to strengthen data interpretation by identifying gaps, checking assumptions, and refining research questions.',
-      'Received mentorship from PwC professionals and learned about the consulting process, including client communication and deliverable preparation.',
-    ],
-  },
-  {
     type: 'Internship',
     badge: '⚙️',
     company: 'Xai Robotics',
@@ -81,6 +68,19 @@ const experience = [
       'Co-led a 5 person cross-functional team through the full product lifecycle, from requirements gathering to a live demo, delivering an automated data cleaning tool designed for business use cases.',
       'Built a responsive frontend in React and Tailwind CSS, enabling users to upload, preview, and configure data cleaning workflows, including automated missing value detection and handling.',
       'Managed task tracking and sprint coordination via Microsoft Teams, ensuring all milestones were met and the project was delivered on time to showcase to industry judges.',
+    ],
+  },
+   {
+    type: 'Externship',
+    badge: '💻',
+    company: 'Extern',
+    title: 'PwC Nonprofit AI Consulting Extern',
+    date: 'June 2026 - August 2026',
+    location: 'Remote',
+    bullets: [
+      'Applied Python, exploratory data analysis, and AI-assisted review to support analysis of multi-source youth justice facility data.',
+      'Used AI tools to strengthen data interpretation by identifying gaps, checking assumptions, and refining research questions.',
+      'Received mentorship from PwC professionals and learned about the consulting process, including client communication and deliverable preparation.',
     ],
   }
 ];
@@ -107,7 +107,7 @@ const projects = [
       { label: 'GitHub', href: 'https://github.com/aparke1/EcoAgent' },
       {
         label: 'Link',
-        href: 'https://app.crewai.com/crews/3550ad98-32d9-45b6-a8ee-775f9c59562b/chats?token=ImQ5NDdlZjExLTk3NzYtNGY3Yi1hNmU0LTNlNGNiNTczM2EyYyI%3D--80d4acf8600df79969323703112123e4fc5929fa',
+        href: 'https://ecoagent.netlify.app',
       },
     ],
   },
