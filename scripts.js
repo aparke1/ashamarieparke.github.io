@@ -40,9 +40,23 @@ const skills = [
   {name: 'UI/UX Principles', icon: 'fa-solid fa-object-group', color: '#2a9d8f' },
   {name: 'Figma', icon: 'fa-brands fa-figma', color: '#f24e1e' },
   {name: 'Product Management', icon: 'fa-solid fa-clipboard-list', color: '#264653' },
+  {name: 'Data Analysis', icon: 'fa-brands fa-chart-bar', color: '#f05138' }
 ];
 
 const experience = [
+  {
+    type: 'Externship',
+    badge: '💻',
+    company: 'Extern',
+    title: 'PwC Nonprofit AI Consulting Extern',
+    date: 'June 2026 - August 2026',
+    location: 'Remote',
+    bullets: [
+      'Applied Python, exploratory data analysis, and AI-assisted review to support analysis of multi-source youth justice facility data.',
+      'Used AI tools to strengthen data interpretation by identifying gaps, checking assumptions, and refining research questions.',
+      'Received mentorship from PwC professionals and learned about the consulting process, including client communication and deliverable preparation.',
+    ],
+  },
   {
     type: 'Internship',
     badge: '⚙️',
@@ -90,7 +104,7 @@ const projects = [
       'A GenAI-powered sustainability advisor that gives personalized, actionable recommendations for individuals and organizations.',
     stack: 'Python, CrewAI, GPT-4',
     links: [
-      { label: 'GitHub', href: 'https://github.com/ashamarieparke/EcoAgent' },
+      { label: 'GitHub', href: 'https://github.com/aparke1/EcoAgent' },
       {
         label: 'Link',
         href: 'https://app.crewai.com/crews/3550ad98-32d9-45b6-a8ee-775f9c59562b/chats?token=ImQ5NDdlZjExLTk3NzYtNGY3Yi1hNmU0LTNlNGNiNTczM2EyYyI%3D--80d4acf8600df79969323703112123e4fc5929fa',
@@ -104,8 +118,8 @@ const projects = [
       'An iOS app that helps users search recipes from ingredients at home and save favorites with a heart icon.',
     stack: 'Swift, SwiftUI, Spoonacular API',
     links: [
-      { label: 'GitHub', href: 'https://github.com/ashamarieparke/RecipePal' },
-      { label: 'GIF Demo', href: 'https://github.com/ashamarieparke/RecipePal/blob/main/DemoGIF.gif' },
+      { label: 'GitHub', href: 'https://github.com/aparke1/RecipePal' },
+      { label: 'GIF Demo', href: 'https://github.com/aparke1/RecipePal/blob/main/DemoGIF.gif' },
     ],
   },
   {
@@ -115,7 +129,7 @@ const projects = [
       'A full-stack web application for crew members based on the tv show Avatar: The Last Airbender, built with React and Supabase.',
     stack: 'React, Supabase',
     links: [
-      { label: 'GitHub', href: 'https://github.com/ashamarieparke/avatar-crewbook' },
+      { label: 'GitHub', href: 'https://github.com/aparke1/avatar-crewbook' },
       { label: 'Web App Link', href: 'https://avatar-crew-book.netlify.app/create' },
     ]
 
@@ -128,7 +142,7 @@ const projects = [
     description:
       'A CLI tool that helps developers create README templates for showcasing project details quickly.',
     stack: 'JavaScript, Node.js, CLI',
-    links: [{ label: 'GitHub', href: 'https://github.com/ashamarieparke/readme-generator' }],
+    links: [{ label: 'GitHub', href: 'https://github.com/aparke1/readme-generator' }],
   },
   {
     icon: 'fa-gamepad',
@@ -136,7 +150,7 @@ const projects = [
     description:
       'A simple guessing game where the user has seven attempts to find the word hidden in the word file.',
     stack: 'Python',
-    links: [{ label: 'GitHub', href: 'https://github.com/ashamarieparke/word-guessing-game' }],
+    links: [{ label: 'GitHub', href: 'https://github.com/aparke1/word-guessing-game' }],
   },
   {
     icon: 'fa-hand-rock',
@@ -144,14 +158,14 @@ const projects = [
     description:
       'A classic rock-paper-scissors game played against a computer opponent that makes random choices.',
     stack: 'Python',
-    links: [{ label: 'GitHub', href: 'https://github.com/ashamarieparke/RPSgame' }],
+    links: [{ label: 'GitHub', href: 'https://github.com/aparke1/RPSgame' }],
   },
   {
     icon: 'fa-laptop-code',
     title: 'Portfolio Website',
     description: 'The site you are looking at now, rebuilt as a React experience with a more polished presentation layer.',
     stack: 'React, HTML5, CSS3, JavaScript',
-    links: [{ label: 'GitHub', href: 'https://github.com/ashamarieparke/ashamarieparke.github.io' }],
+    links: [{ label: 'GitHub', href: 'https://github.com/aparke1/ashamarieparke.github.io' }],
   },
 ];
 
@@ -232,7 +246,7 @@ function App() {
               <a href="https://www.linkedin.com/in/ashamarieparke/" target="_blank" rel="noreferrer" aria-label="LinkedIn">
                 <i className="bi bi-linkedin" />
               </a>
-              <a href="https://github.com/ashamarieparke" target="_blank" rel="noreferrer" aria-label="GitHub">
+              <a href="https://github.com/aparke1" target="_blank" rel="noreferrer" aria-label="GitHub">
                 <i className="bi bi-github" />
               </a>
             </div>
