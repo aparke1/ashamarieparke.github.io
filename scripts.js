@@ -102,7 +102,7 @@ const projects = [
     title: 'EcoAgent',
     description:
       'A GenAI-powered sustainability advisor that gives personalized, actionable recommendations for individuals and organizations.',
-    stack: 'Python, CrewAI, GPT-4',
+    stack: 'Python, CrewAI, GPT-4, React, Tailwind CSS, Supabase, LLM Integration, Product Design',
     links: [
       { label: 'GitHub', href: 'https://github.com/aparke1/EcoAgent' },
       {
