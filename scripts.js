@@ -265,7 +265,7 @@ function App() {
               />
               <div className="portrait-meta">
                 <p className="portrait-name">Ashamarie Parke</p>
-                <p className="portrait-role">Aspiring AI software engineer and product-minded builder</p>
+                <p className="portrait-role">User-Centered Product-minded Builder</p>
               </div>
             </div>
 
