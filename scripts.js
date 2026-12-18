@@ -307,8 +307,10 @@ function App() {
               <i className="fa-solid fa-graduation-cap" />
             </div>
             <div>
-              <h3> Master of Science in AI </h3>
+              <h3>Master of Science in Artificial Intelligence </h3>
               <p>Expected December 2027</p>
+            </div>
+            <div>
               <h3>Bachelor of Science in Computer Science</h3>
               <p> December 2026</p>
             </div>
