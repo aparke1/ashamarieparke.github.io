@@ -310,6 +310,11 @@ function App() {
               <h3>Master of Science in Artificial Intelligence </h3>
               <p>Expected December 2027</p>
             </div>
+          </div>
+          <div className="timeline-item">
+            <div className="timeline-badge">
+              <i className="fa-solid fa-graduation-cap" />
+            </div>
             <div>
               <h3>Bachelor of Science in Computer Science</h3>
               <p> December 2026</p>
