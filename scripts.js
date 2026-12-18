@@ -226,7 +226,7 @@ function App() {
       <main className="layout">
         <section className="hero">
           <div className="hero-copy reveal">
-            <p className="eyebrow">Computer Science student at Florida Atlantic University</p>
+            <p className="eyebrow">Recent CS graduate and AI Grad student at Florida Atlantic University</p>
             <h1>Building polished products with software, AI, and a sharp eye for detail.</h1>
             <p className="hero-text">
               I like turning ideas into clean, useful interfaces and practical systems. I have experience with React, HTML,
@@ -293,7 +293,7 @@ function App() {
         <section id="about" className="info-card reveal">
           <SectionTitle eyebrow="About" title="A quick snapshot" />
           <p>
-            I enjoy exploring software engineering, product management, and AI/ML. I have built a recipe-finding app
+            I'm a recent Computer Science graduate and an AI graduate student at Florida Atlantic University. I enjoy exploring software engineering, product management, and AI/ML. I have built a recipe-finding app
             in Swift, multiple web applications, and several projects that
             helped me grow my fundamentals across different languages and workflows.
           </p>
@@ -307,8 +307,10 @@ function App() {
               <i className="fa-solid fa-graduation-cap" />
             </div>
             <div>
+              <h3> Master of Science in AI </h3>
+              <p>Expected December 2027</p>
               <h3>Bachelor of Science in Computer Science</h3>
-              <p>Expected December 2026</p>
+              <p> December 2026</p>
             </div>
           </div>
         </section>
