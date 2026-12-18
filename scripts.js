@@ -41,6 +41,7 @@ const skills = [
   {name: 'Figma', icon: 'fa-brands fa-figma', color: '#f24e1e' },
   {name: 'Product Management', icon: 'fa-solid fa-clipboard-list', color: '#264653' },
   {name: 'Data Analysis', icon: 'fa-brands fa-chart-bar', color: '#f05138' }
+  {name: 'SQL', icon: 'fa-solid fa-database', color: '#f29111' }
 ];
 
 const experience = [
